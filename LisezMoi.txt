@@ -1,9 +1,16 @@
-
 Le dossier "ec" est pour les sources et programmes dans Eclipse,
-des sections 2 et 4 du document "systematic-secure-numbers".
+des sections 2 et 4 du document "system-secure-numbers".
 
-Décompresser ec.zip dans ~/proj/. 
-Ensuite ec-jfreechart.zip et simulation-math.zip dans ~/proj/ec/.
+Ouvrir ec.zip, copier le dossier dans ~/proj/.
+Ouvrir ensuite ec-jfreechart.zip, simulation-math.zip.
+Copier les dossiers dans ~/proj/ec/.
 
-Le dossier "vs" est pour la section 3: P =? NP.
-Décompresser vs-keys-service.zip dans vs.
+Le dossier "vs" est pour la section 3: P =? NP, ainsi que
+la suite cryptographique pour logiciels Web d'entreprise.
+
+Ouvrir vs.zip, copier le dossier dans ~/proj/.
+Ouvrir vs-keys-service.zip, copier dans vs.
+
+Pour les essais, exécuter nwmodule (dans ~/x64/release), 
+lequel programme peut chiffrer des documents (+ volumes TC). 
+À faire: un programme pour installer ces fichiers automatiquement.
